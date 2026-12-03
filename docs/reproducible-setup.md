@@ -99,3 +99,14 @@ Rebuild any containers and restart processes using the old bundle.
 CI selects Node 24.22.1 or a later 24.x patch for Markdown tooling, following the
 [Node security release](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases).
 These source changes do not establish that external hosting has been updated.
+
+
+## Timezone lock consistency, 3 December 2026
+
+The Windows check compares installed `tzdata` with the single pin in
+`requirements-lock.txt`, then loads America/Chicago and imports the MCP server.
+The previous second hardcoded version rejected the compatible lock refresh in
+[PR #64](https://github.com/ellehelvig/hr-ai-transformation-playbook/pull/64).
+The lock now includes that proposal's 2026.6 pin. This change retains version
+consistency checks; it does not skip them or claim Windows validation from a
+macOS run. Windows CI must pass on the eventual PR head before merge.
