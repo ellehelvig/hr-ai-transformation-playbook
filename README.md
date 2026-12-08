@@ -5,6 +5,10 @@ It covers choosing a use case, redesigning the work, governance, enablement, and
 
 [Read online](https://ellehelvig.github.io/hr-ai-transformation-playbook/) · [Worked decision example](docs/pilot-decision-case-study.md) · [Evidence and limits](docs/evidence-index.md) · [Tests](https://github.com/ellehelvig/hr-ai-transformation-playbook/actions/workflows/ci.yml) · [Resolve demo](https://ellehelvig.github.io/peopleops-resolution-agent/)
 
+[Watch](docs/demo.mp4) · [Try](#try-a-pilot-evidence-review-no-packages) · [Evidence](docs/evidence-index.md)
+
+The captioned demo uses fictional data. It records a workflow, not production readiness.
+
 ## Start with one decision
 
 - **Choose a use case:** [prioritization matrix](01-use-cases/prioritization-matrix.md) and [intake template](01-use-cases/intake-template.md).
@@ -18,7 +22,29 @@ The [pilot evidence review](09-evals/pilot-review/README.md) checks local fictio
 
 [Resolve executive case study](https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/case-study.md) · [Practitioner pilot kit](https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/practitioner-pilot-kit.md)
 
-## Run a synthetic example
+## Try a pilot evidence review (no packages)
+
+Requires Git and Python 3.11 or later. From a directory where you want the clone:
+
+```bash
+git clone https://github.com/ellehelvig/hr-ai-transformation-playbook.git
+cd hr-ai-transformation-playbook
+python3 09-evals/pilot-review/review.py review 09-evals/pilot-review/examples/ready/packet.json --as-of 2026-11-03
+```
+
+Expected disposition: `eligible_for_human_review`, with the production hold still in place. The fixed date makes the fictional example reproducible. It grants no authorization.
+
+From the same repository root, produce a browser-readable result:
+
+```bash
+python3 09-evals/pilot-review/review.py review 09-evals/pilot-review/examples/ready/packet.json --as-of 2026-11-03 --format html > pilot-review.html
+```
+
+Open `pilot-review.html` in your browser. To see a failed evidence gate, replace `ready/packet.json` with `resolve/packet.json`: the preserved historical snapshot produces `pause` and exits `1` intentionally. That packet preserves the original 0/16 observation; it is not the current Resolve regression score. No packages, API keys or model calls are needed.
+
+[What the examples check and cannot prove](09-evals/pilot-review/README.md) · [Worked decision example](docs/pilot-decision-case-study.md)
+
+## Run the full toolchain example
 
 Requires Python 3.11 or later. From a directory where you want the clone:
 
