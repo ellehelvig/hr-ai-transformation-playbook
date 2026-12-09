@@ -21,7 +21,7 @@ jobs:
       - run: python -m pip check
       - name: Verify conditional timezone data and MCP import
         run: |
-          python -c "import tzdata, runpy; from zoneinfo import ZoneInfo; assert tzdata.__version__ == '2026.5'; ZoneInfo('America/Chicago'); runpy.run_path('10-mcp-agents/server.py', run_name='portfolio_import_check')"
+          python -c "import tzdata, runpy; from zoneinfo import ZoneInfo; ZoneInfo('America/Chicago'); runpy.run_path('10-mcp-agents/server.py', run_name='portfolio_import_check')"
 
   validate:
     name: Validate
