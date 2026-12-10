@@ -5,7 +5,7 @@ It covers choosing a use case, redesigning the work, governance, enablement, and
 
 [Read online](https://ellehelvig.github.io/hr-ai-transformation-playbook/) · [Worked decision example](docs/pilot-decision-case-study.md) · [Evidence and limits](docs/evidence-index.md) · [Tests](https://github.com/ellehelvig/hr-ai-transformation-playbook/actions/workflows/ci.yml) · [Resolve demo](https://ellehelvig.github.io/peopleops-resolution-agent/)
 
-[Walkthrough](https://ellehelvig.github.io/walkthroughs.html#playbook) · [Try](#try-a-pilot-evidence-review-no-packages) · [Evidence](docs/evidence-index.md)
+[Walkthrough](https://ellehelvig.github.io/walkthroughs.html#playbook) · [Run locally](#try-a-pilot-evidence-review-no-packages) · [Evidence](docs/evidence-index.md)
 
 The walkthrough opens in your browser and explains the workflow, what I learned, and its limits using fictional data.
 

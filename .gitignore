@@ -45,3 +45,7 @@ Claude outputs/
 .env
 .env.*
 !.env.example
+
+# Local design-review captures stay outside the public source tree
+/assets/review/
+/docs/review/
