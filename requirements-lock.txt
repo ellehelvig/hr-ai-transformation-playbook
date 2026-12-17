@@ -26,7 +26,7 @@ cffi==2.1.1 ; implementation_name == 'pypy' or platform_python_implementation !=
     #   pyzmq
 charset-normalizer==3.5.2
     # via requests
-click==8.5.0 ; sys_platform != 'emscripten'
+click==8.5.1 ; sys_platform != 'emscripten'
     # via uvicorn
 cloudpickle==3.1.2
     # via joblib
