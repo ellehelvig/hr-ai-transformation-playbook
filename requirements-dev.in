@@ -2,3 +2,7 @@
 -r requirements.txt
 -r 10-mcp-agents/requirements.txt
 ruff>=0.12,<1
+
+# Security floors for the notebook image and HTTP stack.
+pillow>=13.0.0,<14
+tornado>=6.6.1,<7
