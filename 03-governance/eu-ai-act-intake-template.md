@@ -4,27 +4,23 @@ A row-per-use-case intake for HR AI systems. Fill one card before you adopt, bui
 
 This is not legal advice. Use it to structure the conversation with Legal, Privacy, and your vendor. Outputs should be reviewed by counsel before relying on them.
 
-## Timing context
+## Legal review before use
 
-The high-risk rules for AI used in employment apply from **2 December 2027**, moved from August 2026 by the AI Omnibus (Regulation (EU) 2026/1744). It is a fixed date. Keep the classification field current now, because vendors and customers are already asking for the evidence trail.
-
-The transparency rules are already live. Since 2 August 2026, if an HR use case chats with people, generates or manipulates content, produces deepfakes, or does emotion recognition, you must disclose it, and breaches can be fined up to EUR 15 million or 3% of worldwide turnover. That exposure is live today, not in December 2027. See [Key dates for HR](README.md#key-dates-for-hr) for the full list.
-
-**Commission guidance on classification.** The Commission published draft Guidelines on high-risk classification under Article 6 on 19 May 2026. The targeted consultation closed 23 July 2026 and the final text is expected around the end of 2026. The employment section is organized around Annex III point 4 and treats systems that source, score, rank, shortlist, assess, match, or target job advertising as high-risk where they materially influence the outcome. Use the draft to pressure-test fields 3 and 4 below, but note two limits: it is still draft, and guidelines are non-binding in any case, since only the CJEU gives the authoritative reading. Re-check for the final text before citing it to a regulator or a customer.
+Use the [official-source index](README.md#legal-sources-for-hr) with Legal and Privacy to confirm system classification, applicable duties, timing and current guidance. This template does not maintain a legal calendar or establish compliance. Historical source reviews are not a substitute for that decision.
 
 ## The 11 fields
 
 Every use case gets a card with these fields. Skipping a field is itself a finding.
 
 1. **Use case and decision stage.** What the system does, and where in the employee or candidate lifecycle it sits (sourcing, screening, interview, offer, onboarding, performance, comp, promotion, internal mobility, retention, separation).
-2. **Provider / deployer split.** Are you the provider (you built it or substantially modified it) or the deployer (you bought or licensed it)? Both sets of obligations apply if you did both.
-3. **Candidate Annex III hook and why.** Which Annex III category likely applies. For HR, the relevant ones are point 4(a) recruitment and selection, and point 4(b) decisions affecting work conditions, promotion, termination, task allocation, performance, or behavior monitoring. State the specific subpoint and why your use case fits.
-4. **Article 6(3) exemption question.** Does the system qualify for the narrow exemption in Article 6(3)? The limbs are: a narrow procedural task; improving the result of a previously completed human activity; detecting decision patterns or deviations from them without replacing or influencing the human assessment; or a preparatory task. Profiling of natural persons is always high-risk, so the exemption is unavailable for it. Default assumption: most HR scoring and ranking use cases do not qualify. Justify any "yes" answer.
-5. **Employer controls input data?** Yes / partial / no. If the vendor controls input data or training data, the deployer still owns oversight and worker notice obligations but loses some practical control over fairness.
+2. **Provider / deployer split.** Ask Legal whether the organization is a provider, deployer or both for this intended use. Record the basis and unresolved questions.
+3. **Candidate Annex III hook and why.** Ask Legal which Annex III category, if any, fits the intended use. Record the proposed category and evidence without treating this card as a legal classification.
+4. **Article 6(3) exemption question.** Ask Legal whether an exemption is available for the actual system and use. Record the analysis, including profiling and material influence on a decision. Do not approve an exemption through this template.
+5. **Employer controls input data?** Yes / partial / no. Name who can inspect, correct and stop each data flow.
 6. **Human oversight owner.** Named role, not a team. Who reviews outputs, who can override, who is on the hook if the system causes harm. If no individual can be named, the use case is not ready to deploy.
-7. **Logs and records retained.** What gets logged, where, for how long. Article 26(6) sets a six-month minimum for deployer-side logs unless other law requires longer (GDPR retention rules often do).
-8. **Worker / representative notice needed.** Article 26(7) requires informing workers and their representatives before deploying a high-risk system in the workplace. Note the channel, timing, and what the notice will say.
-9. **GDPR Article 22 / DPIA touchpoint.** Is there solely automated decision-making with legal or similarly significant effect? If yes, Article 22 protections apply on top of AI Act duties, and they apply now, not in December 2027. Article 22 has been enforceable since May 2018, on its own timeline, independent of the AI Act. At a July 2026 Parliament conference, the EDPS and EDPB said explicitly that the Omnibus delay creates no GDPR safe harbor. The EDPB's 2026 Coordinated Enforcement Framework covers GDPR transparency obligations broadly (Articles 12 to 14) across roughly 25 national DPAs opting in voluntarily; it is not an AI-hiring-specific audit, but recruitment and AI hiring notices are among the areas commentators flag as likely to draw scrutiny. Has a DPIA been completed or scheduled? Note also: under the CJEU's SCHUFA standard, a vendor whose score the employer "heavily relies on" can itself be the Article 22 controller, not just you. Confirm who owns that liability in the vendor contract, don't assume it's automatically yours alone.
+7. **Logs and records retained.** What gets logged, where and by whom? Ask Legal and Privacy to approve retention, deletion and preservation rules.
+8. **Worker / representative notice needed.** Ask Legal and the worker-representative liaison who needs notice or consultation, through which channel and before which activity.
+9. **GDPR Article 22 / DPIA touchpoint.** Ask Legal and the DPO to assess automated-decision protections, meaningful human involvement, controller responsibilities and any impact assessment. Record the review owner and unresolved questions.
 10. **Vendor evidence requested.** Specific artifacts asked for: instructions for use, technical documentation summary, conformity assessment status, logging posture, oversight guidance, fairness testing results, incident reporting commitments.
 11. **Current status.** One of: not assessed, likely limited risk, possible high-risk, counsel needed, blocked pending vendor evidence, approved, in monitoring.
 
@@ -42,6 +38,8 @@ A short rollup table for leadership and audit. Keep it current.
 
 ## Example cards
 
+All companies, review statuses, timing and retention choices below are fictional discussion inputs. They are not legal conclusions, approval records or recommended deadlines.
+
 ### Resume screening AI
 
 1. **Use case and decision stage.** Vendor-licensed model scores inbound applications against job requirements. Recruiter sees ranked list. Used at first-pass screening for tech and ops roles in EU markets.
@@ -50,9 +48,9 @@ A short rollup table for leadership and audit. Keep it current.
 4. **Article 6(3) exemption question.** No. Scoring materially influences the screening decision even with recruiter override available, because volume forces reliance on the ranking.
 5. **Employer controls input data?** Partial. Job descriptions and screening criteria are ours. Training data and model weights are the vendor's.
 6. **Human oversight owner.** Senior Recruiting Operations Manager. Reviews calibration monthly, can disable scoring for any req, owns appeal process.
-7. **Logs and records retained.** Per-candidate score, model version, recruiter override, timestamp. Retained 24 months in vendor SaaS plus our ATS audit log. Exceeds 6-month minimum.
+7. **Logs and records retained.** Per-candidate score, model version, recruiter override, timestamp. Example retention of 24 months in vendor SaaS plus the ATS audit log, pending Legal and Privacy review.
 8. **Worker / representative notice needed.** Yes for candidates (privacy notice updated, AI use disclosed in job posting footer). Works council notified 45 days before go-live in DE and FR markets.
-9. **GDPR Article 22 / DPIA touchpoint.** Not solely automated (recruiter reviews top ranked list). DPIA completed and signed by DPO.
+9. **GDPR Article 22 / DPIA touchpoint.** Counsel and DPO review pending. A recruiter viewing the ranked list does not itself establish meaningful human involvement.
 10. **Vendor evidence requested.** Instructions for use, bias audit summary, logging architecture diagram, conformity assessment status, SOC 2, DPA, incident notification SLA.
 11. **Current status.** Possible high-risk. Blocked pending vendor conformity assessment documentation.
 
@@ -66,9 +64,9 @@ A short rollup table for leadership and audit. Keep it current.
 6. **Human oversight owner.** Recruiting Coordinator Manager.
 7. **Logs and records retained.** Scheduling logs only, 12 months.
 8. **Worker / representative notice needed.** Standard candidate privacy notice covers it.
-9. **GDPR Article 22 / DPIA touchpoint.** No automated decision-making. DPIA not required.
+9. **GDPR Article 22 / DPIA touchpoint.** Scheduling-only intent. DPO must decide whether an impact assessment is required.
 10. **Vendor evidence requested.** DPA, SOC 2, instructions for use.
-11. **Current status.** Likely limited risk. Approved.
+11. **Current status.** Proposed scheduling-only use. Counsel and privacy review pending.
 
 ### Internal mobility recommender
 
@@ -80,9 +78,9 @@ A short rollup table for leadership and audit. Keep it current.
 6. **Human oversight owner.** VP Talent.
 7. **Logs and records retained.** Recommendations shown to each manager, manager actions, employee opt-out status. 24 months.
 8. **Worker / representative notice needed.** Yes. Works council consultation underway in DE, FR, IT, NL.
-9. **GDPR Article 22 / DPIA touchpoint.** Not solely automated. DPIA in progress.
+9. **GDPR Article 22 / DPIA touchpoint.** Human-review design and impact assessment need DPO and Legal review.
 10. **Vendor evidence requested.** Fairness audit across protected groups (age, gender), model card, conformity assessment plan, logging posture.
-11. **Current status.** Possible high-risk. In monitoring, with quarterly fairness review.
+11. **Current status.** Possible high-risk. Not approved; review the evidence and safeguards before any pilot.
 
 ## How to use this template
 

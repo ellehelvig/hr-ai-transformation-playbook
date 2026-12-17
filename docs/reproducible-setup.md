@@ -4,12 +4,12 @@ This setup is for contributors running the tools, evaluations, and repository
 checks. The templates can be read without installing Python packages.
 
 The requirement files declare supported dependency ranges. `requirements-lock.txt`
-records exact direct and transitive versions resolved for Python 3.11 and later.
+records exact direct and transitive versions resolved for Python 3.12 and later.
 CI installs that file so each run uses the same reviewed environment.
 
 ## Install
 
-From the repository root, with Python 3.11 or later:
+From the repository root, with Python 3.12 or later:
 
 ```bash
 python3 -m venv .venv
@@ -32,7 +32,7 @@ setup and can incur costs. Never put API credentials in committed files.
 Install [uv](https://docs.astral.sh/uv/) 0.13.4 or later and run from the repository root:
 
 ```bash
-uv pip compile requirements-dev.in --python-version 3.11 --universal --no-header \
+uv pip compile requirements-dev.in --python-version 3.12 --universal --no-header \
   --upgrade --output-file requirements-lock.txt
 ```
 
@@ -50,6 +50,10 @@ interface the application actually uses.
 The lock does not prove that packages are vulnerability-free. Security updates
 still need review and validation. Optional model SDKs installed for live runs
 are separate from this offline environment.
+
+## Historical dependency review notes
+
+The notes below record earlier runs. They do not define the current supported Python version or supersede the dated validation record.
 
 ## Reviewed dependency PR disposition (10 October 2026)
 

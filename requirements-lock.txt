@@ -36,9 +36,7 @@ colorama==0.4.6 ; sys_platform == 'win32'
     #   pytest
 comm==0.2.3
     # via ipykernel
-contourpy==1.3.3 ; python_full_version < '3.12'
-    # via matplotlib
-contourpy==1.4.0 ; python_full_version >= '3.12'
+contourpy==1.4.0
     # via matplotlib
 cryptography==50.0.2
     # via pyjwt
@@ -117,16 +115,7 @@ nbformat==5.11.1
     #   nbclient
 nest-asyncio2==1.7.4
     # via ipykernel
-numpy==2.4.6 ; python_full_version < '3.12'
-    # via
-    #   -r requirements.txt
-    #   contourpy
-    #   matplotlib
-    #   pandas
-    #   scikit-learn
-    #   scipy
-    #   seaborn
-numpy==2.5.4 ; python_full_version >= '3.12'
+numpy==2.5.4
     # via
     #   -r requirements.txt
     #   contourpy
@@ -148,8 +137,10 @@ parso==0.8.7
     # via jedi
 pexpect==4.9.0 ; sys_platform != 'emscripten' and sys_platform != 'win32'
     # via ipython
-pillow==12.3.0
-    # via matplotlib
+pillow==13.0.0
+    # via
+    #   -r requirements-dev.in
+    #   matplotlib
 platformdirs==4.12.3
     # via jupyter-core
 pluggy==1.6.0
@@ -214,9 +205,7 @@ ruff==0.16.10
     # via -r requirements-dev.in
 scikit-learn==1.9.1
     # via -r requirements.txt
-scipy==1.17.1 ; python_full_version < '3.12'
-    # via scikit-learn
-scipy==1.18.1 ; python_full_version >= '3.12'
+scipy==1.18.1
     # via scikit-learn
 seaborn==0.13.2
     # via -r requirements.txt
@@ -232,8 +221,9 @@ starlette==1.7.0
     #   sse-starlette
 threadpoolctl==3.8.0
     # via scikit-learn
-tornado==6.5.10
+tornado==6.6.2
     # via
+    #   -r requirements-dev.in
     #   ipykernel
     #   jupyter-client
 traitlets==5.16.1
@@ -248,7 +238,6 @@ traitlets==5.16.1
 typing-extensions==4.16.0
     # via
     #   anyio
-    #   ipython
     #   jupyter-client
     #   mcp
     #   pydantic
