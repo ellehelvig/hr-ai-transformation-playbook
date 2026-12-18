@@ -24,7 +24,7 @@ cffi==2.1.1 ; implementation_name == 'pypy' or platform_python_implementation !=
     # via
     #   cryptography
     #   pyzmq
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 click==8.5.1 ; sys_platform != 'emscripten'
     # via uvicorn
