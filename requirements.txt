@@ -2,7 +2,7 @@
 # Pinned to minimum tested versions, not exact versions, so security patches
 # still flow through automatically.
 requests>=2.31.0
-PyYAML>=6.0
+PyYAML>=6.0.5
 nbformat>=5.9.0
 nbclient>=0.9.0
 pandas>=2.0.0
