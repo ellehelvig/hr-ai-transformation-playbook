@@ -198,3 +198,5 @@ Read on 18 November 2026. Practice sources inform the method. Legal points cite 
 8. AI in the Workplace Playbook, SHRM, 2025. Read from a copy of the publication; no web address checked. Supports: building AI literacy training into onboarding for every new hire.
 9. The HR AI Automation Playbook, Zapier, August 2025. Read from a copy of the publication; no web address checked. Supports: vendor-published examples of an AI-drafted "how I work" note that the new hire edits, onboarding scheduling across time zones, and buddy pairing on shared work criteria.
 10. Draft guidelines on the classification of high-risk AI systems, European Commission, 2026 consultation drafts (non-binding). Read from a copy of the publication; no web address checked. Supports: onboarding Q and A bots given as an example outside the employment high-risk uses, and performance monitoring, including probation, treated as its own high-risk category. Draft guidance only.
+
+*This skill supports HR work. It is not legal advice.*

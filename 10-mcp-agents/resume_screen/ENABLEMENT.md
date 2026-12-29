@@ -67,5 +67,5 @@ This is the mitigation for the "Resume screening and scoring" row in
 implements the fairness-and-bias-prevention principle in
 `03-governance/ai-use-policy.md`. If you're asked to add a ranking feature
 later: don't, without a real conversation with Legal and People Analytics
-first. That's not me being precious about my own code, it's the actual
+first. That is the
 governance policy this tool is built to comply with.

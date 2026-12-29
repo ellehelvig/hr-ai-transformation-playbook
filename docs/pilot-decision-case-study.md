@@ -4,7 +4,7 @@ Independent work sample by Elle Helvig. Published 13 November 2026. Fictional ev
 
 ## Problem and contribution
 
-An HR AI pilot can look successful when its evidence is old, incomplete, or tied to another code version. I designed a local review tool that binds declared observations to source/dataset/method identifiers and exact artifact bytes, then exposes gaps before a person considers expansion. I built the implementation with AI-assisted development.
+An HR AI pilot can look successful when its evidence is old, incomplete, or tied to another code version. This local review tool binds declared observations to source/dataset/method identifiers and exact artifact bytes, then exposes gaps before a person considers expansion.
 
 ## Worked decision
 

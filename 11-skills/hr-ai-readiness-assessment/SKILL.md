@@ -221,3 +221,5 @@ Test cases are in `evals/` in the format `claude plugin eval` reads. They were r
 ## Sources
 
 This skill adds no external source. It applies the repo's own maturity scale and Phase 0 gate in `06-roadmap/transformation-roadmap-template.md`, the staging in `04-enablement/adoption-playbook.md`, and the eligibility gates in `01-use-cases/prioritization-matrix.md`. Every legal point goes through the Key dates for HR table in `03-governance/README.md`, whose rows link to the official texts.
+
+*This skill supports HR work. It is not legal advice.*

@@ -212,3 +212,5 @@ Read on 18 November 2026. Practice sources inform the method. Legal points cite 
 9. The State of Organizations 2026, McKinsey & Company, 2026. Read from a copy of the publication; no web address checked. Supports: planning cadence figures (survey of 10,018 leaders and managers), regular scenario planning, and redeploying before eliminating roles.
 10. Rearchitecting workflows (leader guide, 2026 Work Trend Index), Microsoft, 2026. Read from a copy of the publication; no web address checked. Supports: redesigning before automating, following one real request end to end, and naming who is accountable when an agent errs.
 11. Draft guidelines on the classification of high-risk AI systems, European Commission, 2026 consultation drafts (non-binding). Read from a copy of the publication; no web address checked. Supports: examples of task allocation criteria and their risk class. Draft guidance only.
+
+*This skill supports HR work. It is not legal advice.*

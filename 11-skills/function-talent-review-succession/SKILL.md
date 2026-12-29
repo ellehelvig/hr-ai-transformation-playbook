@@ -207,3 +207,5 @@ Read on 18 November 2026. Practice sources inform the method. Legal points cite 
 10. 2026 Work Trend Index Annual Report, Microsoft, May 2026. Read from a copy of the publication; no web address checked. Supports: organizational factors about twice individual factors in reported AI impact (19,854 AI users, Feb to Apr 2026).
 11. Role redesign: a leader's guide to helping your people thrive in the AI era, Microsoft, 2026. Read from a copy of the publication; no web address checked. Supports: asking where a team depends on a person's judgment.
 12. Draft guidelines on the classification of high-risk AI systems, European Commission, 2026 (consultation draft, non-binding). Read from a copy of the publication; no web address checked. Supports: draft guidance on heavy reliance on AI output, omissions such as failure to promote, and human sign-off not changing the risk class.
+
+*This skill supports HR work. It is not legal advice.*

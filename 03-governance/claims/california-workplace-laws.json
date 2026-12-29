@@ -1,7 +1,7 @@
 {
   "scope": "California 2025-2026 session: four workplace laws only",
   "reviewed_on": "2026-10-09",
-  "review_method": "Agent read the selected 09/30/26 Chaptered version in the browser on California Legislative Information. Legal applicability requires counsel review; this is not human legal sign-off.",
+  "review_method": "Read the 09/30/26 chaptered version on California Legislative Information. Legal applicability requires counsel review; this is not legal sign-off.",
   "effective_date_basis": {
     "source": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CONS&division=&title=&part=&chapter=&article=IV",
     "anchor": "California Constitution Article IV, section 8(c)(1)",

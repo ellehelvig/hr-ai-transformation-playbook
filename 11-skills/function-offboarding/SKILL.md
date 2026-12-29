@@ -203,3 +203,5 @@ Read on 18 November 2026. Practice sources inform the method. Legal points cite 
 9. The HR AI Automation Playbook, Zapier, August 2025. Read from a copy of the publication; no web address checked. Supports: vendor-published pattern of one intake record that starts every offboarding step, and the security, compliance, and relationship risks when steps slip.
 10. Workday's Vision for AI Governance, Workday, 2026. Read from a copy of the publication; no web address checked. Supports: vendor-published safeguards for automated workflows: least-privilege access, a named human owner who can halt, and logs of actions and approvals.
 11. Draft guidelines on the classification of high-risk AI systems, European Commission, 2026 consultation drafts (non-binding). Read from a copy of the publication; no web address checked. Supports: termination read to include non-renewal, heavy reliance on AI output counting even with a human sign-off, and a plain contract-end reminder as a possible exception. Draft guidance only.
+
+*This skill supports HR work. It is not legal advice.*

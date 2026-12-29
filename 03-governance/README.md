@@ -48,14 +48,16 @@ Use these official sources as starting points for qualified Legal and Privacy re
 | California AB 1331 (Ch. 851, Stats. 2026) | [Chaptered AB 1331](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1331); [date basis](claims/california-workplace-laws.json) |
 | California SB 951 (Ch. 860, Stats. 2026) | [Chaptered SB 951](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB951); [date basis](claims/california-workplace-laws.json) |
 | California CPPA regulations | [CPPA announcement](https://cppa.ca.gov/announcements/2025/20250923.html); [final regulations](https://cppa.ca.gov/regulations/ccpa_updates.html) |
-| Colorado SB 26-189 (ADMT Act) | [SB 26-189](https://leg.colorado.gov/bills/sb26-189) |
+| Colorado SB 26-189 (ADMT Act) | [SB 26-189](https://leg.colorado.gov/bills/sb26-189); [Attorney General rulemaking page](https://coag.gov/ai/); [adopted rules (PDF)](https://coag.gov/app/uploads/2026/12/AdoptedRules02026-00360.pdf) |
 | California SB 947 (Ch. 859, Stats. 2026) | [Chaptered SB 947](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB947), section 1526.7 |
 | EU AI Act, high-risk HR systems | [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R1744) (the AI Omnibus) |
 | EU AI Act, AI inside regulated products | [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R1744) |
 
 ### Key dates for HR
 
-Confirm any deadline directly with the official source and qualified counsel before a pilot, deployment or training session. Dates, penalty amounts and live enforcement summaries are intentionally not republished here. Earlier research notes remain dated historical records, not current guidance.
+**There are no dates in this playbook's table, on purpose.** When a skill or template says "see the Key dates row," it means the row with that name in the table above. Open the official source, then have counsel confirm what applies, from when, and whether it is being enforced.
+
+Legal dates change faster than a reference toolkit can be checked. A stale date in a governance document is worse than none. The one exception is the [EU AI Act classifier skill](../11-skills/eu-ai-act-hr-classifier/SKILL.md), which needs the current high-risk date to do its job. Dated review notes elsewhere in the repository are historical records.
 
 ## The non-negotiables
 

@@ -64,3 +64,5 @@ Stages follow the repo's maturity scale in [the roadmap template](../../06-roadm
 - Put real employee data into a prompt example. Ask for synthetic or redacted context.
 - Claim a prompt is tested on a model it wasn't. If a prompt has tuning notes that name a model and the person is on a different one, say the behavior may differ. If it has none, say it is untested.
 - Answer a policy question from memory. Point to the org's policy source, or to `10-mcp-agents/policy_qa` if it's a question about this playbook's governance docs.
+
+*This skill supports HR work. It is not legal advice.*

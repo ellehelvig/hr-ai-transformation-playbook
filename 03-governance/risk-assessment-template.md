@@ -141,13 +141,15 @@ Score the overall risk level:
 
 **Note on regulatory exposure.** Federal EEOC enforcement of AI-related disparate impact has been deprioritized since April 2025, but the underlying Title VII liability and private litigation risk have not changed, and state laws are getting more specific, not less. The practical shift is toward private suits. *Mobley v. Workday* is the case practitioners now cite as the template for AI hiring discrimination claims against vendors, not just employers. Score this row on legal exposure, not on how actively a federal agency is enforcing it and not on whether a state has passed something with "AI" in the title.
 
-The [AI literacy curriculum's regulatory landscape module](../04-enablement/hr-ai-literacy-curriculum.md) has the current detail. The points that most often change a score:
+Name the jurisdictions where affected people work, then ask Legal these questions. This template carries no dates on purpose. Use the [official sources by name](README.md#key-dates-for-hr).
 
-- **Colorado.** SB 24-205 was replaced by [SB 26-189](https://leg.colorado.gov/bills/sb26-189), the Automated Decision-Making Technology Act. Its core duties apply to covered consequential decisions made on and after 1 January 2027. Current court-enforcement and rulemaking status were not verified for this review. Counsel must inspect the current orders and rules before an enforcement conclusion. Do not assume that an earlier order applies to the replacement Act, or that the statutory applicability date confirms an enforcement start.
-- **California.** Assess FEHA algorithmic discrimination rules and CPPA requirements separately. The [CPPA package](https://cppa.ca.gov/announcements/2025/20250923.html) took effect on 1 January 2026; risk-assessment compliance begins in 2026 and ADMT notice and consumer-rights compliance begins on 1 January 2027, subject to scope and transition rules. Four workplace laws were approved and chaptered on 30 September 2026: AB 1883 restricts AI emotion inference and neural-data surveillance; AB 1331 limits bathroom surveillance; SB 951 adds technology-displacement details to covered Cal/WARN notices; and SB 947 limits ADS use for discipline or termination. The first three take effect on 1 January 2027; SB 947's new Labor Code part is operative on 1 July 2027. Score exposure based on the actual use, coverage, and exceptions, rather than increasing every California use case's score automatically. See the [curriculum](../04-enablement/hr-ai-literacy-curriculum.md) and [source register](claims/california-workplace-laws.json).
-- **Connecticut.** Public Act 26-15 raises this row's score for any Connecticut workforce as of 1 October 2026. From that date, using an automated employment-related decision technology is not a defense to a discrimination complaint under Conn. Gen. Stat. 46a-60, and the quality, recency, and scope of your anti-bias testing becomes evidence the commission or a court may weigh. That makes the fairness audit below a legal artifact in Connecticut, not just good practice.
-- **Texas.** TRAIGA (HB 149) took effect 1 January 2026 and is narrower than Illinois or Colorado: it reaches intentional discrimination, not disparate impact. The AG's online complaint portal is live at texasattorneygeneral.gov. TRAIGA's disclosure and complaint provisions are scoped to "consumers," a term the statute defines to exclude someone "acting in a commercial or employment context," so lean on the separate intentional-discrimination prohibition for HR use cases.
-- **New Jersey.** There is no AI statute, so it is easy to score as low exposure and wrong to. January 2025 guidance from the Attorney General and the Division on Civil Rights states that the Law Against Discrimination already reaches algorithmic discrimination, that a third-party tool is no defense, and that whether the employer tested for bias may be weighed as evidence.
+- **Colorado.** Does the tool materially influence a covered decision? If so, who sends the notice and the explanation, and who handles corrections and human review on time?
+- **California.** Discrimination rules, privacy rules and newer workplace laws are separate. Check each one against the actual use rather than raising every California score.
+- **Connecticut.** Using an automated tool is not a defense to a discrimination complaint, and your testing may be weighed as evidence. Treat the fairness audit as something a commission may read.
+- **Illinois and New York City.** Is notice required? Does this tool need a bias audit?
+- **Texas.** The law focuses on intentional discrimination, which is narrower than Illinois or Colorado.
+- **New Jersey.** There is no AI hiring statute, so it is easy to score as low exposure, and wrong to. State guidance says existing discrimination law already reaches automated tools.
+- **European Union.** Run the [EU AI Act intake](eu-ai-act-intake-template.md).
 
 ---
 
@@ -174,3 +176,5 @@ Before this use case goes live:
 - [ ] Monitoring plan activated
 - [ ] Escalation path documented and communicated to HR team
 - [ ] Rollback plan defined: [describe how to disable the tool if issues arise]
+
+*This page is for general information. It is not legal advice.*

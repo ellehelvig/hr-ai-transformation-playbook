@@ -66,3 +66,5 @@ Stages follow the repo's maturity scale in [the roadmap template](../../06-roadm
 - Declare a tool fair. A passing four-fifths ratio is a floor, not a verdict.
 - Substitute a vendor's aggregate accuracy number for a group breakdown. That's red flag 6 in the vendor intake checklist.
 - Touch compensation analysis outside an attorney-directed process.
+
+*This skill supports HR work. It is not legal advice.*

@@ -221,3 +221,5 @@ Read on 18 November 2026. Practice sources inform the method. Legal points cite 
 8. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1), NIST, July 2024. https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf. Supports: confabulation risk, fact-checking and verifying sources and citations in generative AI outputs.
 9. AI in the Workplace Playbook, SHRM, 2025. Read from a copy of the publication; no web address checked. Supports: model fact sheets, impact assessments, showing data was lawfully collected, impact assessment before using scraped data.
 10. AIGP Body of Knowledge v2.1, IAPP, effective 2 February 2026. Read from a copy of the publication; no web address checked. Supports: data lineage and right to use, testing for bias and interpretability as well as accuracy, monitoring for drift and poor data, a policy to switch a system off.
+
+*This skill supports HR work. It is not legal advice.*

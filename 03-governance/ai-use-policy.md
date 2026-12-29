@@ -140,7 +140,7 @@ This policy will be reviewed annually and updated when:
 - Relevant regulations change (e.g., new state AI hiring laws, EEOC guidance)
 - A significant incident or concern is identified
 
-**On EEOC guidance specifically:** the EEOC withdrew its 2022 and 2023 AI technical assistance documents in early 2025, and an April 2025 executive order directs federal agencies to deprioritize disparate-impact enforcement. That's an enforcement-priority shift, not a change in the underlying law, Title VII disparate-impact liability is still codified and still enforceable through private litigation, and state and local laws (Illinois, Colorado, NYC, and others) impose independent obligations regardless of federal posture. Principle 3 and the fairness audit requirements in this policy apply exactly as written, don't scope them down because federal enforcement has quieted. See [US federal AI enforcement context](README.md#us-federal-ai-enforcement-context) for detail.
+**On EEOC guidance specifically:** the EEOC withdrew its 2022 and 2023 AI technical assistance documents in early 2025, and an April 2025 executive order directs federal agencies to deprioritize disparate-impact enforcement. That's an enforcement-priority shift, not a change in the underlying law, Title VII disparate-impact liability is still codified and still enforceable through private litigation, and state and local laws (Illinois, Colorado, NYC, and others) impose independent obligations regardless of federal posture. Principle 3 and the fairness audit requirements in this policy apply exactly as written, don't scope them down because federal enforcement has quieted. Start with the [official sources](README.md#legal-sources-for-hr) and ask counsel for the current position.
 
 ---
 
@@ -166,3 +166,5 @@ Neither framework is HR-specific. Both are general-purpose AI governance framewo
 ---
 
 *This is a template document. Adapt it for your organization's specific legal jurisdiction, existing policies, and tool stack before publishing. Have Employment Counsel review before distribution.*
+
+*This page is for general information. It is not legal advice.*

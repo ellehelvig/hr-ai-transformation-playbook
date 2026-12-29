@@ -205,3 +205,5 @@ Read on 18 November 2026. Practice sources inform the method. Legal points cite 
 7. The CHRO Playbook: Top 3 Outcomes of Agentic HR, Workday, May 2026. Read from a copy of the publication; no web address checked. Supports: vendor-published view that HR answers on pay, compliance, and eligibility must be exact, and four questions for evaluating HR AI products.
 8. Workday's Vision for AI Governance, Workday, 2026. Read from a copy of the publication; no web address checked. Supports: vendor-published agent safeguards: a registry entry, a named human owner who can approve, override, or halt, least-privilege access, and trace logs.
 9. The HR AI Automation Playbook, Zapier, August 2025. Read from a copy of the publication; no web address checked. Supports: vendor-published advice to start with high-impact, low-effort work, and the pattern where AI drafts from HRIS data and a person reviews before release.
+
+*This skill supports HR work. It is not legal advice.*

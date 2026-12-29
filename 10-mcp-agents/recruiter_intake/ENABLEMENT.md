@@ -58,5 +58,5 @@ keeps this list useful instead of naggy.
 This is a different intake than `01-use-cases/intake-template.md` (that one
 is for proposing new AI use cases to the governance board). This tool is
 about a specific req getting calibrated for sourcing. If it's confusing
-that both are called "intake," that's worth flagging back to me, naming
-things clearly is part of the job.
+that both are called "intake," tell the tool owner.
+Clear names are part of a usable tool.

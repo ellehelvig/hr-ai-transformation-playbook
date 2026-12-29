@@ -202,3 +202,5 @@ Read on 18 November 2026. Practice sources inform the method. Legal points cite 
 10. Draft guidelines on the classification of high-risk AI systems, European Commission, 2026 (consultation draft, non-binding). Read from a copy of the publication; no web address checked. Supports: draft guidance that pay is part of the terms of work in the employment category and that human sign-off does not change the risk class.
 11. The State of Organizations 2026, McKinsey & Company, 2026. Read from a copy of the publication; no web address checked. Supports: limited career progression cited by 47% of 10,018 surveyed leaders and managers as a barrier to high performance; crediting human ownership of outcomes and fair incentives when people work alongside agents.
 12. 2027 Compliance Checklist, Rippling, updated September 2026. Read from a copy of the publication; no web address checked. Supports: vendor-published practice point to put pay transparency and pay data reporting on the annual compliance calendar. Not cited for any legal requirement or date.
+
+*This skill supports HR work. It is not legal advice.*

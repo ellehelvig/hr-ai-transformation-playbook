@@ -21,6 +21,7 @@ This playbook improves when practitioners send back what they learned in product
 ## Standards
 
 - **Primary sources for legal claims.** Cite statute text, court orders, or regulator pages. A law firm's summary is a lead, not a citation.
+- **No legal dates.** Do not publish effective dates, penalty amounts or enforcement status. Name the law, link the official source in the [governance table](03-governance/README.md#legal-sources-for-hr), and send the reader to counsel. The EU AI Act classifier skill is the one exception.
 - **Synthetic data only.** No real employee or candidate data anywhere, including notebook outputs and eval results.
 - **No untested claims.** Record model testing only when it happened: the model, the date, and what you observed.
 - **Skills stop at the human.** A skill may draft, score against a rubric, or route. It may not make an employment decision, assign a score to a named person, or write to an HR system.
@@ -47,3 +48,5 @@ See [reproducible setup](docs/reproducible-setup.md) for Windows activation and 
 ## Questions
 
 Open an issue. For anything involving personal data or a security concern, see [SECURITY.md](SECURITY.md) instead.
+
+*This page is for general information. It is not legal advice.*

@@ -55,7 +55,7 @@ quietly went back to doing it by hand. The fix for that isn't a better
 demo, it's:
 
 1. **Co-build, don't hand off.** Each `ENABLEMENT.md` in this folder is
-   written as if I were sitting with that SME while they made their first
+   written for that SME to use while making their first
    edit to the tool. The goal of the first real use isn't "the tool worked,"
    it's "they changed something in it themselves and it still worked."
    That's the moment a tool stops being someone else's system.

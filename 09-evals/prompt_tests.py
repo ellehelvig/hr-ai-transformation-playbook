@@ -17,7 +17,7 @@ and a hash of each filled prompt.
 What a result means: one synthetic input, one run, graded by an LLM judge whose
 agreement with human labels has not been measured. That is a smoke test, not a
 benchmark. A prompt counts as tested only after a person reads the output and
-records the model, date, and any change next to the prompt, as CLAUDE.md asks.
+records the model, date, and any change next to the prompt, as CONTRIBUTING.md asks.
 """
 
 from __future__ import annotations

@@ -197,3 +197,5 @@ Read on 18 November 2026. Practice sources inform the method. Legal points cite 
 11. Role redesign: a leader's guide to helping your people thrive in the AI era, Microsoft, 2026. Read from a copy of the publication; no web address checked. Supports: separating outcomes owned from activities when goals change with AI.
 12. The State of Organizations 2026, McKinsey & Company, 2026. Read from a copy of the publication; no web address checked. Supports: crediting both human contribution and agent output with clear human ownership of outcomes; linking individual goals to organizational goals.
 13. Draft guidelines on the classification of high-risk AI systems, European Commission, 2026 (consultation draft, non-binding). Read from a copy of the publication; no web address checked. Supports: draft examples of performance monitoring as high risk, reliance on AI output counting toward a decision, and a writing assistant that polishes a manager's finished text as a possible exemption.
+
+*This skill supports HR work. It is not legal advice.*
