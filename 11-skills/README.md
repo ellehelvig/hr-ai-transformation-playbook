@@ -72,7 +72,7 @@ Ranked by how much risk each one removes per hour of setup. Start at the top.
 | 2 | [hr-prompt-picker](hr-prompt-picker/SKILL.md) | Picks the right prompt from the library for a task, adapts it, and enforces verify-before-use | Highest daily usage, lowest risk. Gets the team practicing with guardrails before anything touches a decision. |
 | 3 | [hr-ai-vendor-review](hr-ai-vendor-review/SKILL.md) | Runs a vendor's documentation against the pre-screen and intake checklist, outputs a gap list | Most HR AI arrives through procurement, not engineering. This is where bad tools get stopped. |
 | 4 | [fairness-audit-prep](fairness-audit-prep/SKILL.md) | Sets up the disparate impact test plan and monitoring template for anything that scores or ranks people | Required by the playbook's third non-negotiable. Do it before go-live, not after a complaint. |
-| 5 | [eu-ai-act-hr-classifier](eu-ai-act-hr-classifier/SKILL.md) | Produces the 11-field EU AI Act card with Annex III hook, Article 6(3) analysis, and GDPR Article 22 touchpoint | Only matters if you touch EU workers or candidates, but if you do, December 2027 is closer than it sounds. |
+| 5 | [eu-ai-act-hr-classifier](eu-ai-act-hr-classifier/SKILL.md) | Produces the 11-field EU AI Act card with Annex III hook, Article 6(3) analysis, and GDPR Article 22 touchpoint | Only matters if you touch EU workers or candidates. If you do, start early: the evidence takes longer to gather than the card takes to fill in. |
 | 6 | [hr-ai-incident-triage](hr-ai-incident-triage/SKILL.md) | Fills the incident report, assigns severity, and routes to the right owner | You hope to never use it. Install it before you need it so the first incident is handled well. |
 
 ## HR function skills
@@ -161,3 +161,5 @@ Copy the structure of any skill here: frontmatter with `name` and `description`,
 - [10 · MCP tools](../10-mcp-agents/README.md): the tools these skills can call when they need deterministic, tested logic (comp banding, policy Q&A)
 - [09 · Evals](../09-evals/README.md): how to test a skill's outputs before rolling it out to a team
 - [03 · Governance](../03-governance/README.md): the source documents every skill points back to
+
+*This page is for general information. It is not legal advice.*

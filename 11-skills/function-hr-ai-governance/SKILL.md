@@ -211,3 +211,5 @@ Read on 18 November 2026. Practice sources inform the method. Legal points cite 
 7. Workday's Vision for AI Governance, Workday, 2026. Read from a copy of the publication; no web address checked. Supports (vendor-published, one viewpoint): the decision-weight triage test and agent inventory fields.
 8. Draft guidelines on the classification of high-risk AI systems, European Commission, consultation drafts (non-binding). Read from a copy of the publication; no web address checked. Supports: the scoring and ranking signal, sign-off not lowering the tier, pipelines judged as a whole, and repurposing a general tool. Draft guidance only; counsel confirms.
 9. The State of Organizations 2026, McKinsey & Company, 2026. Read from a copy of the publication; no web address checked. Supports: the 1 in 6 figure on C-level AI ownership.
+
+*This skill supports HR work. It is not legal advice.*

@@ -26,7 +26,7 @@ Permitted inputs in a future approved pilot would be the minimum request context
 
 ## The choice to keep sensitive work human-led
 
-I would not automate the substance of an accommodation assessment or workplace investigation. A request can require dialogue, discretion, competing obligations, and information the initial text does not contain. The system may help a person reach the right owner. It must not diagnose, determine protected status, decide entitlement, or automatically approve or deny an employment action.
+Do not automate the substance of an accommodation assessment or workplace investigation. A request can require dialogue, discretion, competing obligations, and information the initial text does not contain. The system may help a person reach the right owner. It must not diagnose, determine protected status, decide entitlement, or automatically approve or deny an employment action.
 
 The redesign also changes the manager's role. Managers need to recognize a referral boundary, avoid requesting unnecessary personal detail, and make space for reviewers to challenge an output. A fast response is not useful if it sends the employee to the wrong process.
 

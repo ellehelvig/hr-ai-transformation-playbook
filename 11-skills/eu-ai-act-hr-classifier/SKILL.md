@@ -71,3 +71,5 @@ Stages follow the repo's maturity scale in [the roadmap template](../../06-roadm
 - Treat the December 2027 date as a reason to defer GDPR Article 22 work.
 - Accept "humans can override" as human oversight without describing what the human sees and can do.
 - Guess at works council requirements for a country. It names the country and routes to local counsel.
+
+*This skill supports HR work. It is not legal advice.*

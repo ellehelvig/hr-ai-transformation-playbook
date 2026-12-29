@@ -30,7 +30,6 @@ Thumbs.db
 # Local tooling and working notes (not part of the playbook content)
 github-mcp-server/
 _to_delete/
-Claude outputs/
 
 # Test and lint caches
 .pytest_cache/

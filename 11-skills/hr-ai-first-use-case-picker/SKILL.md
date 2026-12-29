@@ -225,3 +225,5 @@ No external source was added for this skill. The method rests on these repo docu
 3. `06-roadmap/transformation-roadmap-template.md`. Supports: the maturity scale, Phase 1 target use cases, exit gate, and 4 to 6 week results summary.
 4. `04-enablement/adoption-playbook.md`. Supports: staged rehearsal, measuring the entire task, and expand, pause, or stop.
 5. `03-governance/ai-use-policy.md`. Supports: prohibited uses and approved tool categories.
+
+*This skill supports HR work. It is not legal advice.*

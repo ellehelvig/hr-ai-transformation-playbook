@@ -1,9 +1,7 @@
 # Comp banding tool: handoff notes for a Compensation Analyst
 
-This is the doc you'd get if I were pairing with you directly, per the JD's
-"transfer your technical craft so they can independently maintain and evolve
-their own tools." Goal: after reading this, you can update the benchmark data
-and extend the tool without needing an engineer in the room.
+After reading this, a compensation analyst can update the benchmark data and
+extend the tool without needing an engineer in the room.
 
 ## What it does
 
@@ -89,7 +87,7 @@ you are building something similar:
   for a "fuzzy match" feature, a fuzzy match on comp bands is how you end up
   quietly underpaying someone in a role that's adjacent but not the same.
 - **You want it to also handle bonus/equity, not just base**: that's a real
-  next step, not in scope here. Talk to me before extending the schema so
+  next step, not in scope here. Talk to the tool owner before extending the schema so
   the flags logic (retention risk, exception routing) gets extended
   consistently rather than per-field.
 

@@ -73,7 +73,7 @@ A score of 1 on the [eval rubric's](../09-evals/eval-rubric.md) information safe
 
 ## Part 3: Communication
 
-**Internal.** Follow the four steps in [handling the first public failure](../04-enablement/adoption-playbook.md#handling-the-first-public-failure): acknowledge specifically and quickly, explain what went wrong in plain language, fix the actual gap, say what changed. Do not restrict the whole program over an isolated failure.
+**Internal.** Take four steps: acknowledge specifically and quickly, explain what went wrong in plain language, fix the actual gap, say what changed. Do not restrict the whole program over an isolated failure.
 
 **Employee-facing** (if the incident directly affected one or more employees):
 

@@ -4,6 +4,12 @@ Notable changes to the playbook. Regulatory content is checked against primary s
 
 ## [Unreleased]
 
+**28 December 2026**
+
+- **Legal dates removed from teaching and governance materials.** The curriculum pointed to a dates table that no longer held dates, while repeating many of its own. It now teaches six questions that apply across jurisdictions. The risk assessment, vendor checklist and pay equity page follow the same approach.
+- **Colorado's adopted rules linked** in the governance source table.
+- **Five skills featured** in the README, with their recorded test results.
+
 Added
 
 - **HR agent roster.** A page and a YAML template for keeping one row per AI system that does People work: owner, scope, data, handoffs, evidence, logging, how to stop it, and review date. It maps each field to a step in the employee lifecycle. The example fills in this repository's four MCP tool packages and records that none of them logs calls or has a documented off switch yet.
@@ -56,7 +62,7 @@ Changed
 
 - **Attrition notebook reframed.** The named-employee risk card is replaced by segment-level results with small segments suppressed; individual scores are described as a validation step, not an HR decision interface. Drivers use plain labels, the unsourced AUC 0.70 pass bar and the "works well in production" claim are removed, and a limitations section covers synthetic-data optimism and the consequences of predicting individuals.
 - **Quieter README header.** The decorative banner and license badge are replaced by a plain title; the tests badge remains.
-- **Contributor rules match the prompts.** CLAUDE.md, CONTRIBUTING, and the pull request template required tuning notes naming the model tested on every prompt; none exist. The rule now is that prompts are drafts, and model testing is recorded only when it happens.
+- **Contributor rules match the prompts.** CONTRIBUTING and the pull request template required tuning notes naming the model tested on every prompt; none exist. The rule now is that prompts are drafts, and model testing is recorded only when it happens.
 - **Fictional examples say so.** The intake template's exit-interview example described a "manual prototype run on Q1 2026 exit data (n=47)"; it is now labeled fictional throughout, with example targets marked. The incident report's worked example is labeled fictional.
 - **README tour starts with the work redesign case study.** The ROI calculator badge and tour entry are removed; the calculator remains in section 08.
 - **HRBP, People Partner, and HR case owner.** Helpdesk escalations in the eval cases, the business case example, and two prompts now route to the HR case owner rather than an HRBP. HRBP stays where it means the partner aligned to a business leader, including the performance plan dispute case. The case study defines both titles once.

@@ -216,3 +216,5 @@ Read on 18 November 2026. Practice sources inform the method. Legal points cite 
 11. 2027 Compliance Checklist, Rippling, updated September 2026. Read from a copy of the publication; no web address checked. Supports (vendor-published; practice points only, not a legal source): year-end category list, training completion check, AI policy naming employment decisions, confirming candidate notices.
 12. Draft guidelines on the classification of high-risk AI systems, European Commission, consultation drafts (non-binding). Read from a copy of the publication; no web address checked. Supports: freelancers and platform workers in scope of the employment use cases; an example listing does not make a use lawful. Draft guidance only; counsel confirms.
 13. Workday's Vision for AI Governance, Workday, 2026. Read from a copy of the publication; no web address checked. Supports (vendor-published, one viewpoint): the contents checklist for an AI notice.
+
+*This skill supports HR work. It is not legal advice.*

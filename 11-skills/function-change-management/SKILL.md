@@ -209,3 +209,5 @@ Read on 18 November 2026. Practice sources inform the method. Legal points cite 
 10. 2026 Work Trend Index Annual Report, Microsoft, May 2026. Read from a copy of the publication; no web address checked. Supports: 26% of AI users surveyed report clear, consistent leadership alignment on AI.
 11. Rearchitecting workflows: a leader's guide, Microsoft, 2026 (Work Trend Index leader guide). Read from a copy of the publication; no web address checked. Supports: following one real request end to end, redesign before automating, human-led, shared, and AI-run decision zones with checkpoints.
 12. The Human Readiness Operating System, Wowledge, January 2026. Read from a copy of the publication; no web address checked. Supports: vendor-published white paper; checking whether change shifts work onto managers, expanding a pilot only when outcomes, trust, and equity improve.
+
+*This skill supports HR work. It is not legal advice.*

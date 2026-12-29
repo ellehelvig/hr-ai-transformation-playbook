@@ -1,21 +1,16 @@
 # HR AI Transformation Playbook
 
-Independent portfolio work using fictional data. No measured business outcome or production-readiness claim.
+Most HR teams have more AI ideas than ways to decide between them. This playbook takes one idea from first conversation to a pilot decision a leader can defend.
 
-A practical path for HR leaders from an AI idea to a governed pilot decision.
-It covers choosing a use case, redesigning the work, governance, enablement, and evaluation, with runnable examples on invented data.
+It covers choosing the use case, redesigning the work, setting the rules, preparing managers and reviewing the evidence. The examples run, and all of the data is invented. By [Elle Helvig](https://github.com/ellehelvig), M.S., SHRM-SCP.
 
 [Read online](https://ellehelvig.github.io/hr-ai-transformation-playbook/) · [Worked decision example](docs/pilot-decision-case-study.md) · [Evidence and limits](docs/evidence-index.md) · [Tests](https://github.com/ellehelvig/hr-ai-transformation-playbook/actions/workflows/ci.yml) · [Resolve demo](https://ellehelvig.github.io/peopleops-resolution-agent/)
 
 [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#playbook) · [Run locally](#try-a-pilot-evidence-review-no-packages) · [Evidence](docs/evidence-index.md)
 
-The walkthrough opens in your browser and explains the workflow, what I learned, and its limits using fictional data.
+## How it helps
 
-## The HR problem and my decisions
-
-**For HR, talent and AI enablement leaders:** an AI idea needs a workable task design, clear owners, manager practice and evidence for the next decision.
-
-Elle Helvig defined the HR problems, operating model, and governance approach, and built the tools with AI-assisted development. I chose to keep evidence review separate from authorization: even a technically complete packet retains a production hold.
+**The central design choice:** reviewing evidence is separate from giving permission. Even a complete evidence packet keeps its production hold until a person decides.
 
 **What was tested:** saved pilot decisions, tool contracts and executable notebooks. The [dated validation record](docs/portfolio-validation.md) records actual commands and results. The examples do not establish employee adoption, business impact, legal compliance or independent model reliability.
 
@@ -26,9 +21,23 @@ Elle Helvig defined the HR problems, operating model, and governance approach, a
 - **Plan adoption:** [literacy curriculum](04-enablement/hr-ai-literacy-curriculum.md), [facilitator guide](04-enablement/workshop-facilitator-guide.md), and [adoption plan](04-enablement/adoption-playbook.md).
 - **Inspect the software:** [MCP tools](10-mcp-agents/README.md), [notebooks](05-notebooks/README.md), and [evaluation framework](09-evals/README.md).
 
+## Five skills to try first
+
+A skill is a set of instructions an AI assistant follows. Each one stops where a person has to decide.
+
+| Skill | What it does | What it will not do | Test evidence |
+|---|---|---|---|
+| [Readiness assessment](11-skills/hr-ai-readiness-assessment/SKILL.md) | Scores the HR function on seven dimensions and drafts a 90-day plan | Score a named person | 3 cases |
+| [Use-case intake](11-skills/hr-ai-use-case-intake/SKILL.md) | Turns a rough idea into an intake card, a priority and a risk tier | Approve the use case | Not run on a model |
+| [Vendor review](11-skills/hr-ai-vendor-review/SKILL.md) | Checks a vendor's documents and lists the gaps | Accept a claim without evidence | Not run on a model |
+| [Fairness audit prep](11-skills/fairness-audit-prep/SKILL.md) | Sets up the adverse impact test, with a working calculator | Declare a tool fair or legal | Calculator only |
+| [Employee relations](11-skills/function-employee-relations/SKILL.md) | Plans an investigation and summarizes evidence neutrally | Judge credibility or recommend discipline | 3 cases |
+
+The case results come from [one model, graded by the same model family](09-evals/skill-eval-results-2026-11-18.md), after several rounds of fixes. All [25 skills](11-skills/README.md) are there when you need them.
+
 ## Inspect an evidence-based decision
 
-The [pilot evidence review](09-evals/pilot-review/README.md) checks local fictional artifact bytes, version bindings, dates, and observations. Compare its ready, pause, stop, and preserved Resolve-failure examples. Every result keeps a production hold and grants no authorization. [Worked decision example](docs/pilot-decision-case-study.md).
+The [pilot evidence review](09-evals/pilot-review/README.md) checks whether pilot evidence is complete, current and tied to the version being reviewed. Compare its ready, pause, stop, and preserved Resolve-failure examples. Every result keeps a production hold and grants no authorization. [Worked decision example](docs/pilot-decision-case-study.md).
 
 [Resolve executive case study](https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/case-study.md) · [Practitioner pilot kit](https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/practitioner-pilot-kit.md)
 
@@ -104,12 +113,16 @@ This is the proposed operating model. The diagram does not represent an automate
 
 [Use cases](01-use-cases/README.md) · [Draft prompts](02-prompt-library/README.md) · [Governance](03-governance/README.md) · [Enablement](04-enablement/README.md) · [Notebooks](05-notebooks/README.md) · [Roadmap](06-roadmap/README.md) · [Workflow patterns](07-agentic-patterns/README.md) · [ROI measurement](08-roi-measurement/README.md) · [Evals](09-evals/README.md) · [MCP tools](10-mcp-agents/README.md) · [Agent skills](11-skills/README.md)
 
+## Related work
+
+The playbook helps you choose and redesign the work. [The Human Boundary](https://github.com/ellehelvig/the-human-boundary) decides what must stay human. [One connected case](https://ellehelvig.github.io/connected-case.html) follows a fictional candidate through four related projects.
+
 ## Evidence and responsible use
 
 These are reference materials and synthetic demonstrations. No completed employee pilot or measured business outcome is claimed, and a review flag in a tool response is not an enforced approval system.
 
 The [evidence index](docs/evidence-index.md) distinguishes executed code from reference responses, proposed controls, and unvalidated model behavior. No prompt result or model-judge reliability is claimed without a recorded run. [Resolve](https://github.com/ellehelvig/peopleops-resolution-agent) is a separate workflow prototype with published failures and a production hold.
 
-Human owners retain consequential employment decisions. Templates need adaptation and review by HR, Legal, Privacy, and Security as relevant. Legal scope and dates vary by jurisdiction; see the [governance sources and review dates](03-governance/README.md). This is not legal advice.
+Human owners retain consequential employment decisions. Templates need adaptation and review by HR, Legal, Privacy, and Security as relevant. Legal scope and dates vary by jurisdiction, so the playbook links [official sources](03-governance/README.md#legal-sources-for-hr) instead of repeating dates. This is not legal advice.
 
 [MIT license](LICENSE) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Cite this work](CITATION.cff) · [Elle Helvig](https://github.com/ellehelvig)

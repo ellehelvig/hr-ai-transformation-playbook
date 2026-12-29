@@ -197,3 +197,5 @@ Read on 18 November 2026. Practice sources inform the method. Legal points cite 
 9. AI in the Workplace Playbook, SHRM, 2025. Read from a copy of the publication; no web address checked. Supports: role-based AI training in layers, responsible-use topics, prompt practice and shared prompt libraries, peer learning groups, training managers first, defining skills before buying content.
 10. 2026 Work Trend Index Annual Report, Microsoft, May 2026. Read from a copy of the publication; no web address checked. Supports: quality control of AI output as the top-ranked rising human skill (50% of AI users surveyed), manager behaviors linked to stronger AI results.
 11. Draft guidelines on the classification of high-risk AI systems, European Commission, consultation drafts (2026), non-binding. Read from a copy of the publication; no web address checked. Supports: draft view that training is in scope when results feed promotion, pay or continued employment, and learner-only feedback is not.
+
+*This skill supports HR work. It is not legal advice.*

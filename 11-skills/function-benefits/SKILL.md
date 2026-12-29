@@ -193,3 +193,5 @@ Read on 18 November 2026. Practice sources inform the method. Legal points cite 
 9. The CHRO Playbook: Top 3 Outcomes of Agentic HR, Workday, May 2026. Read from a copy of the publication; no web address checked. Supports: vendor-published view that answers on pay and eligibility must be exact, and that self-service answers grounded in a person's entitlements need the same permissions and audit trail as other HR actions.
 10. The HR AI Automation Playbook, Zapier, August 2025. Read from a copy of the publication; no web address checked. Supports: vendor-published pattern of routing accommodation requests to the right team so none are missed.
 11. 2027 Compliance Checklist, Rippling, updated as of September 2026. Read from a copy of the publication; no web address checked. Supports: vendor-published practice point only, not a legal source: a year-end review of benefits limits, filings, and notices.
+
+*This skill supports HR work. It is not legal advice.*

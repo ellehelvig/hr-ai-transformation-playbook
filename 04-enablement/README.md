@@ -22,7 +22,7 @@ Training and adoption resources to build AI fluency across the People Team. With
 
 ## Download status
 
-The PDF and editable PowerPoint were synchronized to the 13 October 2026 curriculum snapshot. All 23 slides and PDF pages were rendered and reviewed. Session hours, synthetic lab boundaries, approach taxonomy, proposed recognition, pilot ownership and review gates are aligned. The slides summarize the material; PowerPoint notes retain the complete curriculum source and its hash. Legal delivery still requires current primary-source and counsel review.
+The PDF and editable PowerPoint match the 28 December 2026 curriculum. Slide 15 changed when legal dates came out of the course; the other 22 were last reviewed on 13 October 2026. Session hours, synthetic lab boundaries, approach taxonomy, proposed recognition, pilot ownership and review gates are aligned. The slides summarize the material; PowerPoint notes retain the complete curriculum source and its hash. Legal delivery still requires current primary-source and counsel review.
 
 Use synthetic examples in approved tools. Do not upload real employee, candidate, compensation, or employer-confidential content for a training exercise. Removing names alone does not establish anonymity.
 

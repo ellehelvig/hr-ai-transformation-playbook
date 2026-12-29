@@ -137,7 +137,7 @@ The `claude-code` backend runs each prompt and each grading call through `claude
 
 **Coverage:** 10 of 41 templates, the HR operations and performance prompts. **Results: none yet.** No run has been done.
 
-A result is one synthetic input, one run, graded by a judge whose agreement with human labels has not been measured. That makes it a smoke test, not a benchmark. A prompt counts as tested only after a person reads its output and records the model, the date, and any change next to the prompt, as [CLAUDE.md](../CLAUDE.md) requires.
+A result is one synthetic input, one run, graded by a judge whose agreement with human labels has not been measured. That makes it a smoke test, not a benchmark. A prompt counts as tested only after a person reads its output and records the model, the date, and any change next to the prompt, as [CONTRIBUTING.md](../CONTRIBUTING.md) requires.
 
 ## Writing new eval cases
 

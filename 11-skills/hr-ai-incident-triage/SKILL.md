@@ -69,3 +69,5 @@ Stages follow the repo's maturity scale in [the roadmap template](../../06-roadm
 - Assign blame to a person. Root cause comes from the postmortem, not the triage.
 - Communicate with the affected employee directly. It drafts nothing for them; Employee Communications and the person's HRBP handle that.
 - Downgrade severity because the impact was small if a prohibited use was involved.
+
+*This skill supports HR work. It is not legal advice.*

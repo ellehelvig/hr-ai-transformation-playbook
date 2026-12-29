@@ -69,3 +69,5 @@ Stages follow the repo's maturity scale in [the roadmap template](../../06-roadm
 - Fill gaps with assumptions about what a reputable vendor "probably" does.
 - Analyze compensation data or pay equity results.
 - Accept a vendor's claim that a system is not high-risk without written Article 6(3) analysis. That's red flag 3 in the intake checklist, and it applies no matter how confident the salesperson sounds.
+
+*This skill supports HR work. It is not legal advice.*

@@ -89,8 +89,7 @@ def extract_requirements(jd_text: str) -> list[str]:
     """Pull requirement-shaped lines out of a JD.
 
     Deterministic on purpose: looks for bulleted/dashed lines (the format
-    almost every real JD, including the one this was built against, actually
-    uses) rather than asking a model to decide what counts as a requirement.
+    most job descriptions use) rather than asking a model to decide what counts as a requirement.
     Falls back to sentence-splitting only if no bullets are found at all, so
     it degrades instead of returning nothing for a plain-paragraph JD.
     """
